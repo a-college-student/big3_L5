@@ -1,0 +1,36 @@
+enumerate() 語法
+
+enumerate(可迭代物, start=0)
+
+| 部分              | 功能說明                         
+| -------------    |  ---------------------------- 
+| `可迭代物`        | 可以一個一個取出的資料，比如 list、tuple、字串 
+| `start=0`（可選） | 索引從哪個數字開始，預設是從 0 開始        
+
+搭配 for 迴圈語法：
+
+for i, item in enumerate(可迭代物):
+    # i 是索引（編號），item 是內容
+
+📘 範例 1：基本用法:
+
+    colors = ['red', 'green', 'blue']
+
+    for i, color in enumerate(colors):
+        print(i, color)
+
+📘 輸出：
+    0 red
+    1 green
+    2 blue
+
+
+-------------------------------------------
+
+📌 不用 enumerate 時（比較）
+    for i in range(len(colors)):
+        print(i, colors[i])
+
+📌跟上面效果一樣，但比較麻煩。
+enumerate() 讓程式更清楚、好讀。
+
